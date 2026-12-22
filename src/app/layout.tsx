@@ -36,7 +36,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
-  title: `${SITE_CONFIG.name} - AI Engineer Portfolio`,
+  title: `${SITE_CONFIG.name} - IT Professional`,
   description: SITE_CONFIG.description,
   authors: [{ name: SITE_CONFIG.name }],
   robots: { index: true, follow: true },

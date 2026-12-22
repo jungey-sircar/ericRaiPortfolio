@@ -24,7 +24,7 @@ export const SITE_CONFIG = {
   url: 'https://aimunna.me/',
   description:
     'Erize Rai - AI-driven Software Engineer specializing in machine learning, deep learning and intelligent system design',
-  ogTitle: 'Erize Rai - AI Engineer Portfolio',
+  ogTitle: 'Erize Rai - IT Professional',
   ogDescription:
     'AI Engineer portfolio featuring projects in computer vision, LLM systems, AI agents and applied ML engineering.',
   siteName: 'Erize Rai Portfolio',
